@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Costa Rica Erkundungskarte</title>
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="theme-color" content="#0f5132">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <link rel="stylesheet" href="lib/leaflet.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="kopfleiste">
+    <div class="titel">🇨🇷 <span>Costa Rica Erkundung</span></div>
+    <div class="suche">
+      <input id="suchfeld" type="search" placeholder="Ort suchen…" autocomplete="off">
+      <ul id="suchtreffer" hidden></ul>
+    </div>
+    <nav class="werkzeuge">
+      <button data-aktion="ebenen" title="Kartenebenen & Themen">🗺️<span>Ebenen</span></button>
+      <button data-aktion="route" title="Route & Fahrzeit berechnen">🚗<span>Route</span></button>
+      <button data-aktion="notiz" title="Notiz an einem Ort setzen">📝<span>Notizen</span></button>
+      <button data-aktion="vergleich" title="Regionen vergleichen">📊<span>Vergleich</span></button>
+      <button data-aktion="wissen" title="Wissen zum Auswandern">📖<span>Wissen</span></button>
+      <button data-aktion="standort" title="Mein Standort">📍<span>Standort</span></button>
+    </nav>
+  </header>
+
+  <main>
+    <div id="karte"></div>
+    <div id="modus-hinweis" hidden></div>
+    <div id="legende"></div>
+    <div id="offline-status" hidden>Offline – Kartendaten lokal verfügbar</div>
+
+    <aside id="panel" class="panel" hidden>
+      <div class="panel-griff" title="Ziehen / Tippen zum Vergrößern"></div>
+      <div class="panel-kopf">
+        <h2 id="panel-titel"></h2>
+        <button id="panel-schliessen" title="Schließen" aria-label="Schließen">✕</button>
+      </div>
+      <div id="panel-inhalt" class="panel-inhalt"></div>
+    </aside>
+  </main>
+
+  <script src="lib/leaflet.js"></script>
+  <script src="daten/geodaten.js"></script>
+  <script src="daten/inhalte.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
