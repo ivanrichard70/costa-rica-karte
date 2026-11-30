@@ -2,7 +2,7 @@
 // - App-Dateien (HTML, JS, Kartendaten) werden beim Installieren komplett gespeichert.
 // - Hintergrund-Kacheln werden beim Ansehen gespeichert (begrenzte Anzahl).
 
-const APP_VERSION = "cr-app-v4";
+const APP_VERSION = "cr-app-v5";
 const KACHEL_CACHE = "cr-kacheln";
 const MAX_KACHELN = 6000;
 

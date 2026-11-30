@@ -385,6 +385,71 @@ window.INHALTE = {
       bauland: "8–40", fahrzeitSJO: "3,5 h", expat: 2 },
   ],
 
+  // ---------------------------------------------------------------------------
+  // Projekte & Eco-Villages zum Besuchen (aus der eigenen Reise-Doku, Stand Nov. 2026).
+  // genau: true = Ort in OpenStreetMap verzeichnet; sonst nur Gegend (radiusKm = Unschärfe).
+  // Bewusst ohne private Angaben (Reisedaten, Finanzen) – die App ist öffentlich.
+  // ---------------------------------------------------------------------------
+  projekte: [
+    { id: "finca-sinai", name: "Finca Sinai (Osa)", art: "Permakultur-Projekt", symbol: "🌱",
+      pos: [-83.2623, 8.8748], genau: false, radiusKm: 3,
+      ortText: "Dorf Sinaí bei Piedras Blancas, Osa – ca. 600 m",
+      kurz: "Permakultur-Finca mit Vanille, Food Forest und Primärwald, betrieben von Irena und dem „Green Team“.",
+      fakten: [
+        ["Fläche", "ca. 25–26 ha, davon 15–17 ha Primärwald"],
+        ["Anbau", "Vanille (2 Sorten, Ernte Okt–Dez), Permakultur, Food Forest, Tiere, Baumschule"],
+        ["Rechtsform", "Gemeinnütziger Verein – Mitgliedschaft erwünscht"],
+        ["Mitmachen", "Vereinsmitgliedschaft oder Work-Exchange (Technik-Hilfe gesucht)"],
+        ["Partner", "Osa Conservation, Jardín Lankester, Bandera Azul"],
+        ["Anfahrt", "Neuer, ganzjährig befahrbarer Weg; 4WD empfohlen"],
+      ],
+      links: [
+        ["YouTube: Finca LaSilvaVida", "https://www.youtube.com/@FincaLaSilvaVida"],
+        ["Airbnb: Cabaña Araña", "https://www.airbnb.de/rooms/918122533765131277"],
+        ["Osa Conservation", "https://osaconservation.org"],
+      ] },
+    { id: "sunshine-farm", name: "Sunshine Farm (Nicoya)", art: "Schweizer Community & Grundstücke", symbol: "🌞",
+      pos: [-85.40, 9.98], genau: false, radiusKm: 15,
+      ortText: "Nicoya-Berge, Pazifikseite, ca. 500 m, Blue Zone – rund 1 h bis Sámara. Genaue Lage nicht öffentlich.",
+      kurz: "Schweizer Familie Schorer (seit 2021) mit Pferdehof und wachsender Nachbarschaft; verkauft Grundstücke.",
+      fakten: [
+        ["Vorhanden", "Reitplatz, Gewächshaus, Pferdestall mit Round Pen, kleine Schule, Schweizer Nachbarn"],
+        ["Geplant", "Community-Zone mit Schwimmteich, Feuerstelle, Gemeinschaftsküche und Fitnessstudio"],
+        ["Grundstücke", "Mehrere Plots (ca. 5.000 m² bis 3 ha), teils mit Dorfwasser, einer mit eigener Quelle"],
+        ["Vor Kauf prüfen", "Wasser (ASADA bzw. Konzession), Folio je Parzelle, öffentlicher Zugang, Baugrenzen im Trockenwald"],
+      ],
+      links: [["YouTube: Sunshine Adventure Vlog", "https://www.youtube.com/@sunshineadventurevlog"]] },
+    { id: "alegria", name: "Alegría Village", art: "Eco-Village (Premium)", symbol: "🏡",
+      pos: [-84.5007, 9.9684], genau: true, ortText: "San Mateo, Alajuela",
+      kurz: "Regeneratives Dorf, gegründet 2018 von Stephen Brooks. Grundstücke ab ca. 290.000 USD. Tagestour ab Atenas gut machbar.",
+      links: [["Ecovillage Tours", "https://ecovillagetours.com/costa-rica"]] },
+    { id: "la-ecovilla", name: "La Ecovilla", art: "Eco-Village (Premium)", symbol: "🏡",
+      pos: [-84.4960, 9.9620], genau: true, ortText: "San Mateo, Alajuela",
+      kurz: "Gegründet von Marcelo Valansi, Häuser um 1,1 Mio. USD. Liegt direkt neben Alegría Village.",
+      links: [["laecovilla.com", "https://www.laecovilla.com"]] },
+    { id: "punta-mona", name: "Punta Mona", art: "Permakultur-Zentrum", symbol: "🌱",
+      pos: [-82.6200, 9.6238], genau: true, ortText: "Karibik bei Manzanillo – nur per Boot oder zu Fuß",
+      kurz: "Permakultur-Zentrum (seit 1995, Stephen Brooks). Kurse, z. B. Permaculture Design Course ab ca. 1.295 USD.",
+      links: [["puntamona.org", "https://puntamona.org"]] },
+    { id: "pachamama", name: "PachaMama", art: "Retreat (Breathwork)", symbol: "🧘",
+      pos: [-85.7393, 10.0353], genau: false, radiusKm: 4, ortText: "Bei San Juanillo, nördlich von Nosara",
+      kurz: "Spirituelle Gemeinschaft und Retreat-Zentrum. Termine über die Website.",
+      links: [["pachamama.com", "https://www.pachamama.com/events"]] },
+    { id: "holos", name: "Holos", art: "Retreat-Zentrum", symbol: "🧘",
+      pos: [-83.7900, 9.2650], genau: false, radiusKm: 4, ortText: "Diamante-Tal bei Dominical",
+      kurz: "Retreat-Zentrum im Diamante-Tal, nahe Uvita/Dominical.", links: [] },
+    { id: "st-michaels", name: "St. Michael's", art: "Eco-Village (Low-Budget)", symbol: "🏡",
+      pos: [-84.4790, 9.5304], genau: false, radiusKm: 5, ortText: "Esterillos / Parrita",
+      kurz: "Homesteads ab ca. 90.000 USD, mit Ratenfinanzierung durch den Verkäufer (Anwalt einschalten!).",
+      links: [["stmichaelscr.com", "https://stmichaelscr.com"]] },
+    { id: "pura-vida-sunsets", name: "Pura Vida Sunsets", art: "Eco-Village (Low-Budget)", symbol: "🏡",
+      pos: [-85.0682, 9.6551], genau: false, radiusKm: 5, ortText: "Montezuma",
+      kurz: "13 günstige Grundstücke mit Permakultur.", links: [] },
+    { id: "rancho-delicioso", name: "Rancho Delicioso", art: "Yoga-/Kunst-Community", symbol: "🧘",
+      pos: [-85.0900, 9.5981], genau: false, radiusKm: 3, ortText: "Cabuya, Südspitze Nicoya",
+      kurz: "Yoga- und Kunst-Community, Einstieg über Work-Exchange.", links: [] },
+  ],
+
   // Infrastruktur-Punkte (Lage ungefähr)
   infrastruktur: [
     { name: "Flughafen Juan Santamaría (SJO)", pos: [-84.2088, 9.9939], art: "flughafen", text: "Wichtigster internationaler Flughafen, Direktflüge nach Europa (u. a. Frankfurt, Madrid, Amsterdam, London, Paris, Zürich – je nach Saison)." },

@@ -95,7 +95,7 @@ const einstellungen = Object.assign({ basiskarte: "osm", thema: "planungsregion"
 einstellungen.ebenen = {
   provinzen: true, kantone: false, strassen: true, parks: true, orte: true, flughaefen: true,
   grenzuebergaenge: false, krankenhaeuser: false, touren: true, wanderwege: false,
-  fitnessStudios: false, fitnessOutdoor: false, notizen: true,
+  fitnessStudios: false, fitnessOutdoor: false, projekte: true, notizen: true,
   ...(gespeicherteEinstellungen.ebenen || {}),
 };
 einstellungen.wanderFilter = {
@@ -380,6 +380,22 @@ function fitnessEbene(art, symbol) {
 }
 ebenen.fitnessStudios = fitnessEbene("studio", "🏋️");
 ebenen.fitnessOutdoor = fitnessEbene("outdoor", "🤸");
+
+// --- Projekte & Eco-Villages zum Besuchen; ungefähre Lage als gestrichelter Kreis ---
+ebenen.projekte = L.layerGroup(INHALT.projekte.flatMap((projekt) => {
+  const lage = [projekt.pos[1], projekt.pos[0]];
+  const teile = [L.marker(lage, {
+    icon: L.divIcon({ className: "", iconSize: [28, 28],
+      html: `<div class="tour-marker" style="border-color:#7b1fa2">${projekt.symbol}</div>` }),
+    title: projekt.name,
+  }).bindTooltip(projekt.name, { direction: "right", className: "ort-label", offset: [12, 0] })
+    .on("click", () => zeigeProjekt(projekt))];
+  if (!projekt.genau) {
+    teile.push(L.circle(lage, { radius: projekt.radiusKm * 1000, color: "#7b1fa2", weight: 1.5,
+      dashArray: "4 6", fillOpacity: 0.06, interactive: false }));
+  }
+  return teile;
+}));
 ebenen.notizen = L.layerGroup();
 
 const ebenenNamen = {
@@ -388,6 +404,7 @@ const ebenenNamen = {
   grenzuebergaenge: "Grenzübergänge", krankenhaeuser: "Krankenhäuser",
   touren: "🥾 Wandertouren (Auswahl)", wanderwege: `🥾 Alle Wanderwege (OSM, ab Zoom ${WEGENETZ_AB_ZOOM})`,
   fitnessStudios: "🏋️ Fitnessstudios (öffentlich)", fitnessOutdoor: "🤸 Outdoor-Fitnessgeräte (gratis)",
+  projekte: "🌱 Projekte & Eco-Villages (Besuche)",
   notizen: "Meine Notizen",
 };
 
@@ -1169,6 +1186,22 @@ function zeigeFitness(index) {
     Die Daten können veraltet sein – vorher anrufen oder online prüfen.</p>`);
 }
 
+function zeigeProjekt(projekt) {
+  zeigePanel(`${projekt.symbol} ${sicher(projekt.name)}`, `
+    <p class="kurztext">${sicher(projekt.art)}</p>
+    <p>${sicher(projekt.kurz)}</p>
+    <dl class="fakten">
+      <dt>Lage</dt><dd>${sicher(projekt.ortText)}${projekt.genau ? ""
+        : `<br><small>Ungefähr – Kreis ≈ ${projekt.radiusKm} km. Genaue Adresse vorab beim Projekt erfragen.</small>`}</dd>
+      ${(projekt.fakten || []).map(([titel, text]) => `<dt>${sicher(titel)}</dt><dd>${sicher(text)}</dd>`).join("")}
+      ${projekt.links.length ? `<dt>Links</dt><dd>${projekt.links.map(([text, url]) => webLink(url, text)).join("<br>")}</dd>` : ""}
+    </dl>
+    <button class="knopf" data-befehl="routeHierher" data-lon="${projekt.pos[0]}" data-lat="${projekt.pos[1]}">🚗 Route hierher</button>
+    <button class="knopf zweit" data-befehl="notizHier" data-lon="${projekt.pos[0]}" data-lat="${projekt.pos[1]}" data-titel="${sicher(projekt.name)}">📝 Notiz</button>
+    <p class="hinweis">Angaben aus Erfahrungsberichten und Videos – Preise und Bedingungen vor Ort prüfen.
+    Vor Landkauf immer Anwalt, Folio und Wasserrechte prüfen.</p>`);
+}
+
 /** Nächste Tour bzw. nächstes Fitnessstudio zu einem Punkt – für „Was ist hier?“. */
 function naechsteTour(pos) {
   return naechsterPunkt(pos, WANDERN.touren.map((tour) => ({ name: tour.name, pos: tour.start, tour })));
@@ -1191,6 +1224,13 @@ const befehle = {
   tourZeigen: (element) => {
     const tour = WANDERN.touren.find((t) => t.id === element.dataset.id);
     if (tour) zeigeBereich(tourGrenzen(tour));
+  },
+  projektOeffnen: (element) => {
+    const projekt = INHALT.projekte.find((p) => p.id === element.dataset.id);
+    if (!projekt) return;
+    if (!einstellungen.ebenen.projekte) { einstellungen.ebenen.projekte = true; wendeEbenenAn(); speichereEinstellungen(); }
+    fliegeZu(projekt.pos[1], projekt.pos[0], projekt.genau ? 14 : 11);
+    zeigeProjekt(projekt);
   },
   fitnessOeffnen: (element) => {
     const index = Number(element.dataset.index);
@@ -1317,6 +1357,7 @@ function suchbareEintraege() {
     ...GEO.kantone.features.map((f) => ({ name: f.properties.name, info: `Kanton, ${f.properties.provinz}`, feature: f })),
     ...INHALT.infrastruktur.map((p) => ({ name: p.name, info: p.art, pos: p.pos })),
     ...WANDERN.touren.map((t) => ({ name: t.name, info: "Wanderung", tour: t })),
+    ...INHALT.projekte.map((p) => ({ name: p.name, info: p.art, projektId: p.id })),
     ...WANDERN.fitness.map((f, index) => f.art === "studio" && ({ name: f.name, info: f.kette || "Fitness", fitnessIndex: index }))
       .filter(Boolean),
   ];
@@ -1342,6 +1383,7 @@ suchtreffer.addEventListener("click", (e) => {
   suchfeld.value = "";
   suchfeld.blur();
   if (eintrag.ort) { fliegeZu(eintrag.pos[1], eintrag.pos[0], 12); zeigeOrt(eintrag.ort); }
+  else if (eintrag.projektId) befehle.projektOeffnen({ dataset: { id: eintrag.projektId } });
   else if (eintrag.tour) befehle.tourOeffnen({ dataset: { id: eintrag.tour.id } });
   else if (eintrag.fitnessIndex !== undefined) befehle.fitnessOeffnen({ dataset: { index: eintrag.fitnessIndex } });
   else if (eintrag.regionId) {
@@ -1436,6 +1478,7 @@ if (!localStorage.getItem("cr-begruesst")) {
       <li><b>🗺️ Ebenen:</b> Karte nach Sicherheit, Preis, Klima, Höhenstufen … einfärben.</li>
       <li><b>🥾 Wandern:</b> ausgewählte Touren mit Höhenprofil, Filtern und Videos, dazu alle Wanderwege aus OpenStreetMap.</li>
       <li><b>🏋️ Fitness:</b> öffentliche Fitnessstudios und kostenlose Outdoor-Geräte (unter 🗺️ Ebenen einschalten).</li>
+      <li><b>🌱 Projekte:</b> Finca Sinai, Sunshine Farm und Eco-Villages zum Besuchen.</li>
       <li><b>🚗 Route:</b> Fahrzeit und Strecke zwischen zwei Punkten – offline berechnet.</li>
       <li><b>📝 Notizen:</b> Eindrücke vor Ort mit Sternen festhalten.</li>
       <li><b>📊 Vergleich</b> und <b>📖 Wissen:</b> Regionen vergleichen, Residenz, Grundstückskauf, Sicherheit.</li>
