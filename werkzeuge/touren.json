@@ -1,0 +1,1666 @@
+{
+  "_hinweis": "Ausgewählte Wandertouren. Wird von werkzeuge/wandern_fitness_aufbereiten.py gelesen. Koordinaten immer [Längengrad, Breitengrad]. wegpunkte: 1 Punkt = nur Startmarker, ab 2 Punkten wird der Weg auf OSM-Pfaden berechnet. art: hin-zurueck | rundweg | strecke | mehrtaegig. stufe: 1 leicht, 2 mittel, 3 schwer. guide: pflicht | empfohlen | nein. km/hm = Gesamtwerte laut Quellen (Richtwerte).",
+  "stand": "Richtwerte, recherchiert November 2026 – Öffnungszeiten, Eintritt und Regeln vor dem Besuch prüfen",
+  "sinac": "Nationalpark (SINAC): Eintritt für Ausländer meist ca. 10–20 USD, Tickets oft nur online (serviciosenlinea.sinac.go.cr), Barzahlung vor Ort oft nicht möglich.",
+  "touren": [
+    {
+      "id": "camino-costa-rica",
+      "name": "El Camino de Costa Rica (Karibik → Pazifik)",
+      "gebiet": "Limón · Cartago · San José · Puntarenas",
+      "art": "mehrtaegig",
+      "km": 280,
+      "hm": 9000,
+      "dauer": "10–16 Tage",
+      "stufe": 3,
+      "guide": "pflicht",
+      "reservierung": false,
+      "eintritt": "Kein Wegzoll. Lokaler Guide im Cabécar-Gebiet (Etappen 3–4) gesetzlich vorgeschrieben; Unterkünfte bei Familien/Lodges selbst buchen.",
+      "saison": "Trockenzeit Dez–Apr; im Nov oft viel Regen",
+      "text": "Fernwanderweg in 16 offiziellen Etappen von Parismina (Karibik) nach Quepos (Pazifik), durch Dörfer, Kaffee- und Zuckerrohrfelder, indigenes Cabécar-Territorium, Tapantí, das Orosi-Tal und den Nebelwald von Cerro Alto (höchster Punkt bei Empalme, 2.347 m). Übernachtung meist bei Einheimischen, das Geld bleibt in den Dörfern.",
+      "tipps": "Burak Yakut ist den Weg im April 2026 in 10 Tagen gegangen (25–30 km pro Tag, ca. 250 km, knapp 8.000 Hm), mit freiem Tag und heißen Quellen in Orosi. Härteste Abschnitte: Pejibaye → Tapantí/Orosi (30 km, 11 h) und der Anstieg zum Nebelwald auf über 2.000 m.",
+      "linienHinweis": "Verlauf auf OSM-Wegen zwischen den Etappenorten berechnet – nur eine Näherung. Offizielle GPX-Dateien: caminodecostarica.org bzw. App FarOut.",
+      "quellen": [
+        [
+          "Offizielle Seite – Etappen",
+          "https://caminodecostarica.org/discover/trail-stages/"
+        ],
+        [
+          "Selbst organisiert wandern",
+          "https://caminodecostarica.org/plan/self-guided/"
+        ],
+        [
+          "Mit Guide / Veranstalter",
+          "https://caminodecostarica.org/plan/with-guide/"
+        ]
+      ],
+      "videos": [
+        [
+          "Burak Yakut Reisen: Camino de Costa Rica – „Atmen zwischen den Weltmeeren“ (April 2026, 10 Tage)",
+          "https://www.youtube.com/results?search_query=Burak+Yakut+Reisen+Camino+de+Costa+Rica"
+        ]
+      ],
+      "etappen": [
+        {
+          "nr": "1A",
+          "von": "Barra de Parismina",
+          "nach": "Muelle Goshen (Boot)",
+          "km": 5.5,
+          "auf": 1,
+          "ab": 2,
+          "stufe": 1,
+          "punkt": [
+            -83.3495,
+            10.3058
+          ],
+          "boot": true
+        },
+        {
+          "nr": "1B",
+          "von": "Muelle Goshen",
+          "nach": "Cimarrones",
+          "km": 23.5,
+          "auf": 104,
+          "ab": null,
+          "stufe": 2,
+          "punkt": [
+            -83.3104,
+            10.1723
+          ]
+        },
+        {
+          "nr": "2",
+          "von": "Cimarrones",
+          "nach": "Las Brisas de Pacuarito",
+          "km": 14.6,
+          "auf": 725,
+          "ab": 196,
+          "stufe": 2,
+          "punkt": [
+            -83.4248,
+            10.0982
+          ]
+        },
+        {
+          "nr": "3",
+          "von": "Las Brisas de Pacuarito",
+          "nach": "Tsiöbata (Guide-Pflicht)",
+          "km": 12.5,
+          "auf": 550,
+          "ab": 664,
+          "stufe": 3,
+          "punkt": [
+            -83.4652,
+            10.0008
+          ]
+        },
+        {
+          "nr": "4",
+          "von": "Tsiöbata",
+          "nach": "Tres Equis",
+          "km": 6.2,
+          "auf": 441,
+          "ab": 271,
+          "stufe": 2,
+          "punkt": [
+            -83.5368,
+            9.9845
+          ]
+        },
+        {
+          "nr": "5",
+          "von": "Tres Equis",
+          "nach": "Pacayitas",
+          "km": 13.1,
+          "auf": 517,
+          "ab": 257,
+          "stufe": 1,
+          "punkt": [
+            -83.5722,
+            9.9595
+          ]
+        },
+        {
+          "nr": "6",
+          "von": "Pacayitas",
+          "nach": "La Suiza",
+          "km": 12.4,
+          "auf": 371,
+          "ab": 690,
+          "stufe": 2,
+          "punkt": [
+            -83.5821,
+            9.8857
+          ]
+        },
+        {
+          "nr": "7",
+          "von": "La Suiza",
+          "nach": "Humo de Pejibaye",
+          "km": 18.3,
+          "auf": 728,
+          "ab": 594,
+          "stufe": 2,
+          "punkt": [
+            -83.6116,
+            9.8528
+          ]
+        },
+        {
+          "nr": "8",
+          "von": "Humo de Pejibaye",
+          "nach": "PN Tapantí",
+          "km": 16.0,
+          "auf": 1165,
+          "ab": 610,
+          "stufe": 2,
+          "punkt": [
+            -83.715,
+            9.8023
+          ]
+        },
+        {
+          "nr": "9",
+          "von": "Tapantí / Purisil",
+          "nach": "Navarro del Muñeco (über Orosi)",
+          "km": 23.2,
+          "auf": 932,
+          "ab": 934,
+          "stufe": 2,
+          "punkt": [
+            -83.7826,
+            9.75
+          ]
+        },
+        {
+          "nr": "10",
+          "von": "Navarro del Muñeco",
+          "nach": "Palo Verde",
+          "km": 9.1,
+          "auf": 653,
+          "ab": 379,
+          "stufe": 3,
+          "punkt": [
+            -83.9089,
+            9.7907
+          ]
+        },
+        {
+          "nr": "11",
+          "von": "Palo Verde",
+          "nach": "Cerro Alto",
+          "km": 10.0,
+          "auf": 928,
+          "ab": 324,
+          "stufe": 3,
+          "punkt": [
+            -83.9469,
+            9.7862
+          ]
+        },
+        {
+          "nr": "12",
+          "von": "Cerro Alto (Empalme 2.347 m)",
+          "nach": "San Pablo de León Cortés",
+          "km": 18.8,
+          "auf": 406,
+          "ab": 992,
+          "stufe": 2,
+          "punkt": [
+            -83.956,
+            9.724
+          ]
+        },
+        {
+          "nr": "13",
+          "von": "San Pablo de León Cortés",
+          "nach": "Nápoles de Tarrazú",
+          "km": 18.5,
+          "auf": 260,
+          "ab": 275,
+          "stufe": 2,
+          "punkt": [
+            -84.0344,
+            9.6752
+          ]
+        },
+        {
+          "nr": "14",
+          "von": "Nápoles de Tarrazú",
+          "nach": "Abzweig Naranjillo",
+          "km": 13.4,
+          "auf": 364,
+          "ab": 1067,
+          "stufe": 1,
+          "punkt": [
+            -84.0653,
+            9.6078
+          ]
+        },
+        {
+          "nr": "15",
+          "von": "Naranjillo",
+          "nach": "Esquipulas",
+          "km": 11.4,
+          "auf": 950,
+          "ab": 1464,
+          "stufe": 1,
+          "punkt": [
+            -84.0384,
+            9.5631
+          ]
+        },
+        {
+          "nr": "16",
+          "von": "Esquipulas",
+          "nach": "Quepos (Pazifik)",
+          "km": 22.4,
+          "auf": 365,
+          "ab": null,
+          "stufe": 2,
+          "punkt": [
+            -84.0515,
+            9.4791
+          ],
+          "ende": [
+            -84.1625,
+            9.4321
+          ]
+        }
+      ]
+    },
+    {
+      "id": "poas-runde",
+      "name": "Rund um den Vulkan Poás (4 Tage)",
+      "gebiet": "Alajuela · Heredia",
+      "art": "mehrtaegig",
+      "km": 112,
+      "hm": 4000,
+      "dauer": "4 Tage",
+      "stufe": 3,
+      "guide": "nein",
+      "reservierung": false,
+      "eintritt": "Kein Eintritt – Strecke über Landstraßen und Feldwege; Lodges selbst buchen.",
+      "saison": "Trockenzeit Dez–Apr (Feb/März: Westseite trocken und heiß, Karibikseite oft Nebel/Regen)",
+      "text": "Eigene Fernwanderung von Burak Yakut (Feb./März 2026): in 4 Tagen ca. 112 km und knapp 4.000 Hm einmal um den Poás, ohne auf den Gipfel zu gehen. Über Bajos del Toro (Wasserfälle, Nebelwald auf ca. 2.000 m), am erloschenen Vulkan Congo und einem Kratersee vorbei, über Poasito (Erdbeerstände, Blick auf das Valle Central) zurück ins warme Tal. Tag 1: 31,2 km/+1.510 m · Tag 2: ca. 21 km/+400 m · Tag 3: 31,6 km/+1.500 m · Tag 4: ca. 24 km, höchster Punkt ca. 2.200 m.",
+      "tipps": "Unterwegs gibt es Sodas und Restaurants, daher reicht leichtes Gepäck. Hier treffen zwei Klimazonen aufeinander: auf der Pazifikseite blauer Himmel, auf der Karibikseite Wolken.",
+      "linienHinweis": "Verlauf aus dem Video rekonstruiert (Etappenorte: Grecia → Bajos del Toro → Laguna Hule/Congo → Poasito → zurück) und auf OSM-Wegen berechnet. Die genaue Route ist nicht veröffentlicht.",
+      "quellen": [
+        [
+          "Burak Yakut Reisen (Webseite)",
+          "https://www.burakjagut-reisen.de"
+        ]
+      ],
+      "videos": [
+        [
+          "Burak Yakut Reisen: 4 Tage um den Vulkan Poás (März 2026)",
+          "https://www.youtube.com/results?search_query=Burak+Yakut+Reisen+Vulkan+Po%C3%A1s"
+        ]
+      ],
+      "etappen": [
+        {
+          "nr": "1",
+          "von": "Grecia (Zuhause)",
+          "nach": "Bajos del Toro",
+          "km": 31.2,
+          "auf": 1510,
+          "ab": null,
+          "stufe": 3,
+          "punkt": [
+            -84.3119,
+            10.073
+          ]
+        },
+        {
+          "nr": "2",
+          "von": "Bajos del Toro",
+          "nach": "Lodge am Kratersee (Laguna Hule / Vulkan Congo)",
+          "km": 21,
+          "auf": 400,
+          "ab": null,
+          "stufe": 2,
+          "punkt": [
+            -84.2996,
+            10.2134
+          ]
+        },
+        {
+          "nr": "3",
+          "von": "Laguna Hule / Cinchona",
+          "nach": "Lodge bei Poasito (1.800 m)",
+          "km": 31.6,
+          "auf": 1500,
+          "ab": null,
+          "stufe": 3,
+          "punkt": [
+            -84.208,
+            10.2983
+          ]
+        },
+        {
+          "nr": "4",
+          "von": "Poasito (Hochpunkt 2.200 m)",
+          "nach": "zurück ins Tal (Grecia)",
+          "km": 24,
+          "auf": null,
+          "ab": null,
+          "stufe": 2,
+          "punkt": [
+            -84.196,
+            10.1611
+          ],
+          "ende": [
+            -84.3119,
+            10.073
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chirripo",
+      "name": "Cerro Chirripó – höchster Berg (3.821 m)",
+      "gebiet": "PN Chirripó · Pérez Zeledón",
+      "wegpunkte": [
+        [
+          -83.574,
+          9.47
+        ],
+        [
+          -83.4886,
+          9.4842
+        ]
+      ],
+      "art": "hin-zurueck",
+      "km": 39,
+      "hm": 2300,
+      "dauer": "2–3 Tage",
+      "stufe": 3,
+      "guide": "nein",
+      "reservierung": true,
+      "eintritt": "SINAC-Eintritt pro Tag (Ausländer ca. 21 USD, Stand 2025) + Übernachtung in der Base Crestones; Reservierung Monate im Voraus.",
+      "saison": "Trockenzeit Dez–Apr; Mai meist gesperrt (Wartung), nachts Frost möglich",
+      "text": "Von San Gerardo de Rivas (ca. 1.500 m) 14,5 km steil hinauf zur Hütte Base Crestones (3.400 m), am nächsten Morgen 5 km zum Gipfel. Bei klarem Wetter sieht man Pazifik und Karibik gleichzeitig. Gletscherseen, Páramo-Landschaft.",
+      "tipps": "Sehr früh starten (5 Uhr). Gepäcktransport per Pferd möglich. Warme Kleidung!",
+      "quellen": [
+        [
+          "SINAC Online-Tickets",
+          "https://serviciosenlinea.sinac.go.cr"
+        ]
+      ]
+    },
+    {
+      "id": "valle-silencio",
+      "name": "Valle del Silencio (La Amistad)",
+      "gebiet": "PILA Sektor Altamira · Buenos Aires",
+      "wegpunkte": [
+        [
+          -83.0106,
+          9.0306
+        ],
+        [
+          -82.9619,
+          9.1116
+        ]
+      ],
+      "art": "hin-zurueck",
+      "km": 40,
+      "hm": 2000,
+      "dauer": "3 Tage",
+      "stufe": 3,
+      "guide": "pflicht",
+      "reservierung": true,
+      "eintritt": "SINAC-Eintritt + Guide und Hütte (Albergue Valle del Silencio) über den Sektor Altamira buchen.",
+      "saison": "Trockenzeit Jan–Apr",
+      "text": "Abgelegene Tour im Internationalen Park La Amistad (UNESCO-Welterbe) über Bergkämme mit Eichen-Nebelwald bis ins stille Hochtal mit Páramo und Bergseen. Kaum Besucher.",
+      "quellen": [
+        [
+          "SINAC – Parque Internacional La Amistad",
+          "https://www.sinac.go.cr"
+        ]
+      ]
+    },
+    {
+      "id": "cerro-muerte",
+      "name": "Cerro Buenavista (Cerro de la Muerte, 3.491 m)",
+      "gebiet": "Interamericana km 89 · Páramo",
+      "wegpunkte": [
+        [
+          -83.769,
+          9.5553
+        ],
+        [
+          -83.7565,
+          9.5543
+        ]
+      ],
+      "art": "hin-zurueck",
+      "km": 6,
+      "hm": 250,
+      "dauer": "2–3 h",
+      "stufe": 2,
+      "guide": "nein",
+      "reservierung": false,
+      "eintritt": "frei (Zufahrtsstraße zu den Antennen)",
+      "saison": "morgens klar, ab Mittag Wolken; ganzjährig",
+      "text": "Kurze Wanderung im Páramo, oberhalb der Baumgrenze. Bei klarem Wetter Blick auf Chirripó und beide Meere. Die Zufahrt über die Antennenstraße ist steil.",
+      "tipps": "Höhe nicht unterschätzen, warme Jacke mitnehmen."
+    },
+    {
+      "id": "los-quetzales",
+      "name": "PN Los Quetzales – Sendero El Robledal",
+      "gebiet": "Dota · Interamericana km 76",
+      "wegpunkte": [
+        [
+          -83.8521,
+          9.6407
+        ]
+      ],
+      "art": "rundweg",
+      "km": 3,
+      "hm": 150,
+      "dauer": "1,5–2 h",
+      "stufe": 2,
+      "guide": "empfohlen",
+      "reservierung": true,
+      "eintritt": "SINAC – seit 2025 nur online buchbar",
+      "saison": "Quetzal-Brutzeit Feb–Mai",
+      "text": "Eichen-Nebelwald auf ca. 2.800 m mit uralten, moosbehangenen Bäumen. Hier sieht man oft Quetzals.",
+      "quellen": [
+        [
+          "Delfino: Tickets nur online",
+          "https://delfino.cr/2025/04/entradas-al-parque-nacional-los-quetzales-se-compraran-unicamente-via-web"
+        ]
+      ]
+    },
+    {
+      "id": "savegre-catarata",
+      "name": "Wasserfall San Gerardo de Dota (Savegre)",
+      "gebiet": "San Gerardo de Dota",
+      "wegpunkte": [
+        [
+          -83.8052,
+          9.5573
+        ],
+        [
+          -83.8023,
+          9.5888
+        ]
+      ],
+      "art": "hin-zurueck",
+      "km": 7,
+      "hm": 350,
+      "dauer": "3 h",
+      "stufe": 2,
+      "guide": "nein",
+      "reservierung": false,
+      "eintritt": "privat, kleine Gebühr (Savegre Lodge)",
+      "saison": "ganzjährig, Trockenzeit angenehmer",
+      "text": "Durch Nebel- und Eichenwald am Río Savegre entlang zu einem Wasserfall. San Gerardo ist einer der besten Orte, um Quetzals zu sehen."
+    },
+    {
+      "id": "cerro-vueltas",
+      "name": "Reserva Cerro Las Vueltas",
+      "gebiet": "Dota",
+      "wegpunkte": [
+        [
+          -83.8538,
+          9.6331
+        ]
+      ],
+      "art": "rundweg",
+      "km": 5,
+      "hm": 300,
+      "dauer": "2–3 h",
+      "stufe": 2,
+      "guide": "empfohlen",
+      "reservierung": false,
+      "eintritt": "über Cerro Vueltas Lodge",
+      "saison": "ganzjährig",
+      "text": "Biologisches Reservat auf über 3.000 m mit Eichenwald und Páramo, Wege ab der Lodge (Sendero Las Bromelias, Musgos)."
+    },
+    {
+      "id": "barva-laguna",
+      "name": "Laguna Barva (Volcán Barva)",
+      "gebiet": "PN Braulio Carrillo · Sektor Barva (Heredia)",
+      "wegpunkte": [
+        [
+          -84.117,
+          10.1275
+        ],
+        [
+          -84.1055,
+          10.134
+        ]
+      ],
+      "art": "hin-zurueck",
+      "km": 5,
+      "hm": 250,
+      "dauer": "2–3 h",
+      "stufe": 2,
+      "guide": "nein",
+      "reservierung": false,
+      "eintritt": "SINAC; Zufahrt über Sacramento, letzte Kilometer nur mit 4x4 oder zu Fuß",
+      "saison": "Trockenzeit; sonst sehr schlammig",
+      "text": "Nebelwald-Wanderung zum Kratersee des Barva auf 2.840 m. Ruhiger als Poás und Irazú, nahe San José.",
+      "tipps": "Gummistiefel oder wasserdichte Schuhe."
+    },
+    {
+      "id": "quebrada-gonzalez",
+      "name": "Braulio Carrillo – Sendero El Ceibo & Las Palmas",
+      "gebiet": "Ruta 32 · Sektor Quebrada González",
+      "wegpunkte": [
+        [
+          -83.9378,
+          10.1616
+        ]
+      ],
+      "art": "rundweg",
+      "km": 3,
+      "hm": 150,
+      "dauer": "1,5–2 h",
+      "stufe": 1,
+      "guide": "empfohlen",
+      "reservierung": false,
+      "eintritt": "SINAC",
+      "saison": "ganzjährig (Regenwald – immer nass)",
+      "text": "Leicht erreichbarer Regenwald direkt an der Ruta 32 (San José–Limón). Gute Vogelbeobachtung.",
+      "tipps": "Auto nur auf dem bewachten Parkplatz abstellen."
+    },
+    {
+      "id": "poas-krater",
+      "name": "Volcán Poás – Kraterblick",
+      "gebiet": "PN Volcán Poás",
+      "wegpunkte": [
+        [
+          -84.2302,
+          10.1868
+        ],
+        [
+          -84.2325,
+          10.1907
+        ]
+      ],
+      "art": "hin-zurueck",
+      "km": 1.5,
+      "hm": 50,
+      "dauer": "45 min",
+      "stufe": 1,
+      "guide": "nein",
+      "reservierung": true,
+      "eintritt": "SINAC – nur mit Online-Ticket und fester Uhrzeit, kurze Aufenthaltsdauer",
+      "saison": "früh morgens beste Sicht",
+      "text": "Gepflasterter Weg zum Aussichtspunkt über dem aktiven Krater mit (manchmal) türkisfarbener Säurelagune. Je nach Aktivität des Vulkans teilweise gesperrt."
+    },
+    {
+      "id": "irazu",
+      "name": "Volcán Irazú – Cráter Principal",
+      "gebiet": "PN Volcán Irazú · Cartago",
+      "wegpunkte": [
+        [
+          -83.8525,
+          9.979
+        ]
+      ],
+      "art": "hin-zurueck",
+      "km": 2,
+      "hm": 80,
+      "dauer": "1 h",
+      "stufe": 1,
+      "guide": "nein",
+      "reservierung": true,
+      "eintritt": "SINAC – Online-Ticket",
+      "saison": "morgens vor den Wolken",
+      "text": "Höchster Vulkan Costa Ricas (3.432 m). Kurzer Weg zum Hauptkrater; an klaren Tagen Blick bis zu beiden Meeren."
+    },
+    {
+      "id": "prusia",
+      "name": "Bosque de Prusia (Sektor Prusia, Irazú)",
+      "gebiet": "Cartago · Tierra Blanca",
+      "wegpunkte": [
+        [
+          -83.8754,
+          9.9598
+        ],
+        [
+          -83.8822,
+          9.9689
+        ]
+      ],
+      "art": "rundweg",
+      "km": 5,
+      "hm": 250,
+      "dauer": "2–3 h",
+      "stufe": 2,
+      "guide": "nein",
+      "reservierung": false,
+      "eintritt": "SINAC",
+      "saison": "ganzjährig, Picknickplätze",
+      "text": "Kiefern- und Zypressenwald an der Flanke des Irazú – bei Einheimischen beliebt für Sonntagswanderungen und Picknick (Sendero El Roble, Cabeza de Vaca)."
+    },
+    {
+      "id": "tapanti",
+      "name": "PN Tapantí – Sendero Oropéndola & Árboles Caídos",
+      "gebiet": "Orosi · Cartago",
+      "wegpunkte": [
+        [
+          -83.7826,
+          9.75
+        ],
+        [
+          -83.7762,
+          9.7507
+        ]
+      ],
+      "art": "rundweg",
+      "km": 4,
+      "hm": 200,
+      "dauer": "2–3 h",
+      "stufe": 2,
+      "guide": "nein",
+      "reservierung": false,
+      "eintritt": "SINAC",
+      "saison": "eines der regenreichsten Gebiete des Landes – Regenschutz!",
+      "text": "Feuchter Bergregenwald mit Flussbadestelle und Wasserfall-Aussichtspunkt. Tapantí liegt auch am Camino de Costa Rica (Etappe 8/9)."
+    },
+    {
+      "id": "monte-sky",
+      "name": "Monte Sky (Orosi)",
+      "gebiet": "Orosi",
+      "wegpunkte": [
+        [
+          -83.8318,
+          9.7421
+        ]
+      ],
+      "art": "rundweg",
+      "km": 6,
+      "hm": 400,
+      "dauer": "3–4 h",
+      "stufe": 2,
+      "guide": "nein",
+      "reservierung": false,
+      "eintritt": "privates Reservat, Gebühr vor Ort",
+      "saison": "ganzjährig",
+      "text": "Nebelwald-Reservat oberhalb des Orosi-Tals mit Wasserfällen und Aussicht."
+    },
+    {
+      "id": "carpintera",
+      "name": "Cerro La Carpintera",
+      "gebiet": "La Unión · Cartago",
+      "wegpunkte": [
+        [
+          -83.9811,
+          9.8858
+        ],
+        [
+          -83.9756,
+          9.8827
+        ]
+      ],
+      "art": "hin-zurueck",
+      "km": 6,
+      "hm": 350,
+      "dauer": "2–3 h",
+      "stufe": 2,
+      "guide": "nein",
+      "reservierung": false,
+      "eintritt": "frei",
+      "saison": "ganzjährig",
+      "text": "Hausberg im Osten von San José mit Nebelwald-Resten und Blick über das Valle Central. Teil der Fernroute „El Paso de la Tribu“."
+    },
+    {
+      "id": "escazu-pico",
+      "name": "Cerros de Escazú – Pico Alto / Rabo de Mico",
+      "gebiet": "Escazú · Aserrí",
+      "wegpunkte": [
+        [
+          -84.149,
+          9.879
+        ],
+        [
+          -84.1381,
+          9.8478
+        ]
+      ],
+      "art": "hin-zurueck",
+      "km": 9,
+      "hm": 900,
+      "dauer": "4–5 h",
+      "stufe": 3,
+      "guide": "empfohlen",
+      "reservierung": false,
+      "eintritt": "frei (Zone Protectora)",
+      "saison": "Trockenzeit; nicht allein gehen",
+      "text": "Steiler Aufstieg vom Rand der Stadt in die Berge über Escazú mit weitem Blick über San José. Zum Rabo de Mico (2.428 m), dem höchsten Punkt der Berge um San José.",
+      "tipps": "Wegen vereinzelter Überfälle nur in Gruppen oder mit lokalem Guide gehen."
+    },
+    {
+      "id": "cerro-zurqui",
+      "name": "Cerro Zurquí",
+      "gebiet": "Heredia · San Isidro",
+      "wegpunkte": [
+        [
+          -84.0319,
+          10.0554
+        ],
+        [
+          -84.0282,
+          10.0605
+        ]
+      ],
+      "art": "hin-zurueck",
+      "km": 4,
+      "hm": 300,
+      "dauer": "2 h",
+      "stufe": 2,
+      "guide": "nein",
+      "reservierung": false,
+      "eintritt": "frei",
+      "saison": "ganzjährig",
+      "text": "Gipfel am Rand des Braulio Carrillo mit Nebelwald, beliebt bei Wanderern aus Heredia."
+    },
+    {
+      "id": "cerro-caricias",
+      "name": "Cerro Caricias (Bosque Caricias)",
+      "gebiet": "San Isidro de Heredia",
+      "wegpunkte": [
+        [
+          -84.0417,
+          10.0526
+        ],
+        [
+          -84.037,
+          10.0501
+        ]
+      ],
+      "art": "hin-zurueck",
+      "km": 3,
+      "hm": 200,
+      "dauer": "1,5 h",
+      "stufe": 1,
+      "guide": "nein",
+      "reservierung": false,
+      "eintritt": "privat, kleine Gebühr",
+      "saison": "ganzjährig",
+      "text": "Kurzer Aussichtsberg mit Blick auf das Valle Central, gut für einen Sonnenuntergang."
+    },
+    {
+      "id": "refugio-dantas",
+      "name": "Refugio Dantas & Monte de la Cruz",
+      "gebiet": "San Rafael de Heredia",
+      "wegpunkte": [
+        [
+          -84.0769,
+          10.0657
+        ],
+        [
+          -84.0592,
+          10.1004
+        ]
+      ],
+      "art": "strecke",
+      "km": 6,
+      "hm": 400,
+      "dauer": "2–3 h (einfach)",
+      "stufe": 2,
+      "guide": "nein",
+      "reservierung": false,
+      "eintritt": "Monte de la Cruz frei; Refugio Dantas privat",
+      "saison": "ganzjährig, kühl (ca. 1.800–2.200 m)",
+      "text": "Kühle Bergwälder über Heredia, Wochenend-Ausflugsziel der Einheimischen."
+    },
+    {
+      "id": "cerro-chompipe",
+      "name": "Cerro Chompipe",
+      "gebiet": "San Rafael de Heredia",
+      "wegpunkte": [
+        [
+          -84.067,
+          10.0754
+        ]
+      ],
+      "art": "hin-zurueck",
+      "km": 5,
+      "hm": 300,
+      "dauer": "2–3 h",
+      "stufe": 2,
+      "guide": "nein",
+      "reservierung": false,
+      "eintritt": "frei",
+      "saison": "ganzjährig",
+      "text": "Waldgipfel (ca. 2.250 m) in der Zona Protectora Cerros de la Hondura."
+    },
+    {
+      "id": "laguna-hule",
+      "name": "Laguna Hule (Kratersee bei Bosque Alegre)",
+      "gebiet": "Río Cuarto · Alajuela",
+      "wegpunkte": [
+        [
+          -84.2044,
+          10.2969
+        ],
+        [
+          -84.208,
+          10.2983
+        ]
+      ],
+      "art": "hin-zurueck",
+      "km": 4,
+      "hm": 250,
+      "dauer": "2 h",
+      "stufe": 2,
+      "guide": "nein",
+      "reservierung": false,
+      "eintritt": "privat/kommunal, Gebühr vor Ort",
+      "saison": "ganzjährig",
+      "text": "Abstieg in einen bewaldeten Explosionskrater mit See, nahe dem Vulkan Congo. Liegt an der Poás-Runde."
+    },
+    {
+      "id": "catarata-toro",
+      "name": "Catarata del Toro (Bajos del Toro)",
+      "gebiet": "Bajos del Toro · Sarchí",
+      "wegpunkte": [
+        [
+          -84.2714,
+          10.2543
+        ],
+        [
+          -84.2726,
+          10.2534
+        ]
+      ],
+      "art": "hin-zurueck",
+      "km": 2,
+      "hm": 200,
+      "dauer": "1–1,5 h",
+      "stufe": 2,
+      "guide": "nein",
+      "reservierung": false,
+      "eintritt": "privat, Gebühr vor Ort",
+      "saison": "ganzjährig",
+      "text": "90 m hoher Wasserfall, der in einen erloschenen Krater stürzt. Viele Treppen. In der Gegend gibt es weitere Fälle (Blue Falls, Catarata Bajos del Toro)."
+    },
+    {
+      "id": "pozo-verde",
+      "name": "Laguna Pozo Verde & Volcán Porvenir",
+      "gebiet": "PN Juan Castro Blanco",
+      "wegpunkte": [
+        [
+          -84.3587,
+          10.2627
+        ],
+        [
+          -84.3568,
+          10.2571
+        ]
+      ],
+      "art": "hin-zurueck",
+      "km": 4,
+      "hm": 200,
+      "dauer": "2 h",
+      "stufe": 2,
+      "guide": "empfohlen",
+      "reservierung": false,
+      "eintritt": "SINAC / kommunal",
+      "saison": "Trockenzeit",
+      "text": "Wenig besuchter Nationalpark mit Bergwald und Kraterlagune zwischen Zarcero und Bajos del Toro."
+    },
+    {
+      "id": "rio-celeste",
+      "name": "Río Celeste – Wasserfall & Los Teñideros",
+      "gebiet": "PN Volcán Tenorio",
+      "wegpunkte": [
+        [
+          -84.987,
+          10.7154
+        ],
+        [
+          -84.997,
+          10.7006
+        ]
+      ],
+      "art": "hin-zurueck",
+      "km": 6.5,
+      "hm": 300,
+      "dauer": "3 h",
+      "stufe": 2,
+      "guide": "nein",
+      "reservierung": true,
+      "eintritt": "SINAC (Ausländer ca. 12 USD) – Tickets online, Kontingent; Baden verboten",
+      "saison": "Trockenzeit – nach starkem Regen ist das Wasser trüb statt hellblau",
+      "text": "Der berühmte himmelblaue Fluss: Wasserfall (viele Stufen), Lagune Azul, Borbollones (blubbernde Quellen) und Los Teñideros, wo zwei Flüsse sich mischen und das Wasser blau wird.",
+      "quellen": [
+        [
+          "SINAC Online-Tickets",
+          "https://serviciosenlinea.sinac.go.cr"
+        ]
+      ]
+    },
+    {
+      "id": "rincon-cangreja",
+      "name": "Rincón de la Vieja – Catarata La Cangreja",
+      "gebiet": "Sektor Las Pailas · Liberia",
+      "wegpunkte": [
+        [
+          -85.347,
+          10.777
+        ],
+        [
+          -85.3783,
+          10.7741
+        ]
+      ],
+      "art": "hin-zurueck",
+      "km": 10,
+      "hm": 400,
+      "dauer": "4–5 h",
+      "stufe": 2,
+      "guide": "nein",
+      "reservierung": true,
+      "eintritt": "SINAC – Online-Ticket; montags geschlossen (prüfen)",
+      "saison": "Trockenzeit Dez–Apr; Start bis spätestens 11 Uhr",
+      "text": "Durch Trockenwald und Savanne zu einem 30 m hohen Wasserfall mit blauem Becken. Im selben Sektor: Rundweg Las Pailas (3 km) mit Schlammtöpfen und Fumarolen."
+    },
+    {
+      "id": "rincon-pailas",
+      "name": "Rincón de la Vieja – Rundweg Las Pailas",
+      "gebiet": "Sektor Las Pailas",
+      "wegpunkte": [
+        [
+          -85.347,
+          10.777
+        ]
+      ],
+      "art": "rundweg",
+      "km": 3.5,
+      "hm": 150,
+      "dauer": "1,5–2 h",
+      "stufe": 1,
+      "guide": "nein",
+      "reservierung": true,
+      "eintritt": "SINAC – Online-Ticket",
+      "saison": "ganzjährig",
+      "text": "Vulkanische Aktivität aus der Nähe: blubbernde Schlammtöpfe, Fumarolen, ein Mini-Vulkan, dazu Hängebrücke und saisonaler Wasserfall."
+    },
+    {
+      "id": "llanos-cortes",
+      "name": "Catarata Llanos de Cortés",
+      "gebiet": "Bagaces · Guanacaste",
+      "wegpunkte": [
+        [
+          -85.2986,
+          10.5243
+        ]
+      ],
+      "art": "hin-zurueck",
+      "km": 0.6,
+      "hm": 40,
+      "dauer": "30 min",
+      "stufe": 1,
+      "guide": "nein",
+      "reservierung": false,
+      "eintritt": "kommunal, kleine Gebühr",
+      "saison": "ganzjährig, Badestelle",
+      "text": "Breiter Wasserfall mit Sandstrand-Becken, nur wenige Minuten von der Interamericana."
+    },
+    {
+      "id": "indio-desnudo",
+      "name": "Santa Rosa – Sendero Indio Desnudo",
+      "gebiet": "PN Santa Rosa",
+      "wegpunkte": [
+        [
+          -85.6114,
+          10.8365
+        ]
+      ],
+      "art": "rundweg",
+      "km": 1,
+      "hm": 20,
+      "dauer": "45 min",
+      "stufe": 1,
+      "guide": "nein",
+      "reservierung": false,
+      "eintritt": "SINAC",
+      "saison": "Trockenzeit (Trockenwald)",
+      "text": "Kurzer Lehrpfad durch tropischen Trockenwald (UNESCO-Welterbe Área de Conservación Guanacaste) beim historischen Hacienda-Gebäude."
+    },
+    {
+      "id": "cabo-blanco",
+      "name": "Cabo Blanco – Sendero Sueco",
+      "gebiet": "Reserva Cabo Blanco · Nicoya",
+      "wegpunkte": [
+        [
+          -85.092,
+          9.588
+        ],
+        [
+          -85.1093,
+          9.5656
+        ]
+      ],
+      "art": "hin-zurueck",
+      "km": 9,
+      "hm": 450,
+      "dauer": "4 h",
+      "stufe": 2,
+      "guide": "nein",
+      "reservierung": false,
+      "eintritt": "SINAC; Mo/Di geschlossen (prüfen)",
+      "saison": "ganzjährig, heiß – viel Wasser",
+      "text": "Ältestes Schutzgebiet Costa Ricas. Hügeliger Weg durch Wald mit Brüllaffen zu einem einsamen Strand an der Südspitze der Nicoya-Halbinsel."
+    },
+    {
+      "id": "montezuma",
+      "name": "Wasserfälle von Montezuma",
+      "gebiet": "Montezuma · Nicoya",
+      "wegpunkte": [
+        [
+          -85.0705,
+          9.6555
+        ]
+      ],
+      "art": "hin-zurueck",
+      "km": 2,
+      "hm": 100,
+      "dauer": "1–2 h",
+      "stufe": 2,
+      "guide": "nein",
+      "reservierung": false,
+      "eintritt": "Parkgebühr; oberer Weg über Sun Trails",
+      "saison": "ganzjährig",
+      "text": "Kurzer, rutschiger Weg am Fluss entlang zum unteren Wasserfall mit Badebecken. Nicht von den Felsen springen (Unfälle)."
+    },
+    {
+      "id": "carara",
+      "name": "PN Carara – Sendero Universal & Quebrada Bonita",
+      "gebiet": "Tárcoles · Garabito",
+      "wegpunkte": [
+        [
+          -84.6005,
+          9.78
+        ]
+      ],
+      "art": "rundweg",
+      "km": 3,
+      "hm": 30,
+      "dauer": "1,5–2 h",
+      "stufe": 1,
+      "guide": "empfohlen",
+      "reservierung": false,
+      "eintritt": "SINAC",
+      "saison": "früh morgens (Rote Aras)",
+      "text": "Übergangswald zwischen trockenem Norden und feuchtem Süden. Ein Teil ist barrierefrei (Sendero Universal). Beste Chancen auf Rote Aras, Krokodile an der Tárcoles-Brücke."
+    },
+    {
+      "id": "cerro-cangreja",
+      "name": "PN La Cangreja – Cerro La Cangreja",
+      "gebiet": "Mastatal · Puriscal",
+      "wegpunkte": [
+        [
+          -84.3739,
+          9.6735
+        ],
+        [
+          -84.3681,
+          9.7296
+        ]
+      ],
+      "art": "hin-zurueck",
+      "km": 10,
+      "hm": 700,
+      "dauer": "5–6 h",
+      "stufe": 3,
+      "guide": "empfohlen",
+      "reservierung": false,
+      "eintritt": "SINAC",
+      "saison": "Trockenzeit",
+      "text": "Kleiner, kaum besuchter Nationalpark mit Primärwald und Aussichtsgipfel, gut erreichbar über Rancho Mastatal."
+    },
+    {
+      "id": "gemelas-turrubares",
+      "name": "Cataratas Las Gemelas (Turrubares)",
+      "gebiet": "Turrubares",
+      "wegpunkte": [
+        [
+          -84.3572,
+          9.6701
+        ]
+      ],
+      "art": "hin-zurueck",
+      "km": 3,
+      "hm": 200,
+      "dauer": "1,5 h",
+      "stufe": 2,
+      "guide": "nein",
+      "reservierung": false,
+      "eintritt": "privat",
+      "saison": "Regenzeit mehr Wasser",
+      "text": "Zwei Wasserfälle nebeneinander in einer wenig touristischen Gegend."
+    },
+    {
+      "id": "manuel-antonio",
+      "name": "PN Manuel Antonio – Perezoso & Punta Catedral",
+      "gebiet": "Quepos",
+      "wegpunkte": [
+        [
+          -84.144,
+          9.3905
+        ],
+        [
+          -84.1468,
+          9.3779
+        ]
+      ],
+      "art": "hin-zurueck",
+      "km": 5,
+      "hm": 150,
+      "dauer": "3–4 h inkl. Strand",
+      "stufe": 1,
+      "guide": "empfohlen",
+      "reservierung": true,
+      "eintritt": "SINAC (ca. 18 USD) – nur Online-Ticket mit Uhrzeit; an einem Wochentag geschlossen; keine Speisen erlaubt",
+      "saison": "ganzjährig, früh kommen",
+      "text": "Kleiner, sehr beliebter Park: breiter Hauptweg (Sendero Perezoso, Faultiere!) zu Traumstränden und Rundweg auf die Halbinsel Punta Catedral. Ein Guide findet die Tiere viel leichter.",
+      "quellen": [
+        [
+          "SINAC Online-Tickets",
+          "https://serviciosenlinea.sinac.go.cr"
+        ]
+      ]
+    },
+    {
+      "id": "nauyaca",
+      "name": "Cataratas Nauyaca",
+      "gebiet": "Platanillo · Pérez Zeledón",
+      "wegpunkte": [
+        [
+          -83.82,
+          9.2745
+        ],
+        [
+          -83.8069,
+          9.2545
+        ]
+      ],
+      "art": "hin-zurueck",
+      "km": 8,
+      "hm": 300,
+      "dauer": "3–4 h",
+      "stufe": 2,
+      "guide": "nein",
+      "reservierung": false,
+      "eintritt": "privat (Familienbetrieb), Gebühr im Büro an der Straße Dominical–San Isidro; alternativ Transport per Geländewagen",
+      "saison": "ganzjährig; Badebecken",
+      "text": "Zweistufiger Wasserfall (insgesamt ca. 60 m) mit großem Badebecken. Gut ausgebauter Fahrweg über Farmland."
+    },
+    {
+      "id": "uvita-catarata",
+      "name": "Catarata Uvita",
+      "gebiet": "Uvita",
+      "wegpunkte": [
+        [
+          -83.7303,
+          9.177
+        ]
+      ],
+      "art": "hin-zurueck",
+      "km": 1,
+      "hm": 60,
+      "dauer": "45 min",
+      "stufe": 1,
+      "guide": "nein",
+      "reservierung": false,
+      "eintritt": "privat, kleine Gebühr",
+      "saison": "ganzjährig",
+      "text": "Kleiner Wasserfall mit natürlicher Rutsche, ideal für Familien."
+    },
+    {
+      "id": "punta-uvita",
+      "name": "Punta Uvita – „Walflosse“ (PN Marino Ballena)",
+      "gebiet": "Uvita · Bahía",
+      "wegpunkte": [
+        [
+          -83.753,
+          9.153
+        ],
+        [
+          -83.7613,
+          9.1469
+        ]
+      ],
+      "art": "hin-zurueck",
+      "km": 3,
+      "hm": 10,
+      "dauer": "1,5 h",
+      "stufe": 1,
+      "guide": "nein",
+      "reservierung": false,
+      "eintritt": "SINAC (Strandeingang)",
+      "saison": "nur bei Ebbe! Wale Jul–Okt und Dez–Apr",
+      "text": "Strandwanderung auf die Sandbank, die aus der Luft wie eine Walflosse aussieht."
+    },
+    {
+      "id": "hacienda-baru",
+      "name": "Hacienda Barú – Regenwald & Mangroven",
+      "gebiet": "Dominical",
+      "wegpunkte": [
+        [
+          -83.8808,
+          9.2661
+        ]
+      ],
+      "art": "rundweg",
+      "km": 5,
+      "hm": 150,
+      "dauer": "2–3 h",
+      "stufe": 1,
+      "guide": "empfohlen",
+      "reservierung": false,
+      "eintritt": "privates Schutzgebiet, Gebühr",
+      "saison": "ganzjährig",
+      "text": "Wege durch Regenwald, Mangroven und zum Strand – gute Tierbeobachtung."
+    },
+    {
+      "id": "corcovado-sirena",
+      "name": "Corcovado – La Leona → Sirena",
+      "gebiet": "PN Corcovado · Osa",
+      "wegpunkte": [
+        [
+          -83.4602,
+          8.4431
+        ],
+        [
+          -83.5894,
+          8.4801
+        ]
+      ],
+      "art": "strecke",
+      "km": 20,
+      "hm": 100,
+      "dauer": "1 langer Tag (+ Übernachtung Sirena)",
+      "stufe": 3,
+      "guide": "pflicht",
+      "reservierung": true,
+      "eintritt": "SINAC + zertifizierter Guide Pflicht; Übernachtung in der Station Sirena Wochen vorher buchen",
+      "saison": "Trockenzeit Dez–Apr; Flussquerungen nur bei Ebbe",
+      "text": "Strandwanderung von Carate über La Leona zur Station Sirena, einem der artenreichsten Orte der Erde (Tapire, Aras, Ameisenbären, Pumas). Hitze, weicher Sand, Flussquerungen mit Krokodilen und Bullenhaien.",
+      "quellen": [
+        [
+          "SINAC Online-Tickets",
+          "https://serviciosenlinea.sinac.go.cr"
+        ]
+      ]
+    },
+    {
+      "id": "corcovado-patos",
+      "name": "Corcovado – Los Patos → Sirena",
+      "gebiet": "PN Corcovado · Osa",
+      "wegpunkte": [
+        [
+          -83.5083,
+          8.5729
+        ],
+        [
+          -83.5894,
+          8.4801
+        ]
+      ],
+      "art": "strecke",
+      "km": 20,
+      "hm": 300,
+      "dauer": "8–10 h",
+      "stufe": 3,
+      "guide": "pflicht",
+      "reservierung": true,
+      "eintritt": "SINAC + Guide Pflicht",
+      "saison": "Trockenzeit",
+      "text": "Durch den Primärwald im Inneren der Osa-Halbinsel zur Station Sirena. Anstrengend, viele Flussquerungen, aber kaum andere Wanderer."
+    },
+    {
+      "id": "drake-sanpedrillo",
+      "name": "Küstenweg Bahía Drake → San Pedrillo",
+      "gebiet": "Drake · Osa",
+      "wegpunkte": [
+        [
+          -83.665,
+          8.69
+        ],
+        [
+          -83.7314,
+          8.6112
+        ]
+      ],
+      "art": "strecke",
+      "km": 17,
+      "hm": 300,
+      "dauer": "6–7 h",
+      "stufe": 2,
+      "guide": "empfohlen",
+      "reservierung": false,
+      "eintritt": "bis zur Parkgrenze frei, im Park SINAC + Guide",
+      "saison": "Trockenzeit",
+      "text": "Abwechslungsreicher Küstenpfad mit einsamen Buchten (Playa San Josecito) und Flussmündungen bis an den Rand des Corcovado."
+    },
+    {
+      "id": "cahuita",
+      "name": "PN Cahuita – Küstenweg",
+      "gebiet": "Cahuita · Limón",
+      "wegpunkte": [
+        [
+          -82.839,
+          9.735
+        ],
+        [
+          -82.813,
+          9.7495
+        ],
+        [
+          -82.817,
+          9.724
+        ]
+      ],
+      "art": "strecke",
+      "km": 8,
+      "hm": 20,
+      "dauer": "3–4 h (einfach)",
+      "stufe": 1,
+      "guide": "empfohlen",
+      "reservierung": false,
+      "eintritt": "Eingang Kelly Creek: freiwillige Spende; Puerto Vargas: SINAC",
+      "saison": "ganzjährig; Sep/Okt am trockensten",
+      "text": "Flacher Weg zwischen karibischem Strand und Regenwald um die Punta Cahuita: Faultiere, Kapuzineraffen, Waschbären. Unterwegs Schnorchelmöglichkeiten am Korallenriff (nur mit Guide)."
+    },
+    {
+      "id": "punta-mona",
+      "name": "Manzanillo → Punta Mona",
+      "gebiet": "Gandoca-Manzanillo · Talamanca",
+      "wegpunkte": [
+        [
+          -82.656,
+          9.633
+        ],
+        [
+          -82.62,
+          9.624
+        ]
+      ],
+      "art": "hin-zurueck",
+      "km": 11,
+      "hm": 150,
+      "dauer": "5–6 h",
+      "stufe": 2,
+      "guide": "empfohlen",
+      "reservierung": false,
+      "eintritt": "Refugio Gandoca-Manzanillo – frei/Spende",
+      "saison": "Sep/Okt am trockensten",
+      "text": "Regenwald und einsame Karibikbuchten im Tierschutzgebiet ganz im Südosten. Der Pfad ist schlammig und teils schlecht markiert."
+    },
+    {
+      "id": "cerro-tortuguero",
+      "name": "Cerro Tortuguero",
+      "gebiet": "Tortuguero · Limón",
+      "wegpunkte": [
+        [
+          -83.5275,
+          10.584
+        ]
+      ],
+      "art": "hin-zurueck",
+      "km": 2,
+      "hm": 120,
+      "dauer": "1,5 h + Bootsfahrt",
+      "stufe": 2,
+      "guide": "pflicht",
+      "reservierung": false,
+      "eintritt": "Gebühr + lokaler Guide, Anfahrt per Boot",
+      "saison": "ganzjährig; Schildkröten Jul–Okt",
+      "text": "Einziger „Berg“ an der Karibikküste (119 m, ein alter Vulkankegel) mit Blick über Kanäle, Regenwald und Meer."
+    },
+    {
+      "id": "fortuna-catarata",
+      "name": "Catarata Río Fortuna",
+      "gebiet": "La Fortuna",
+      "wegpunkte": [
+        [
+          -84.674,
+          10.4525
+        ],
+        [
+          -84.6693,
+          10.4392
+        ]
+      ],
+      "art": "hin-zurueck",
+      "km": 1.5,
+      "hm": 150,
+      "dauer": "1 h",
+      "stufe": 2,
+      "guide": "nein",
+      "reservierung": false,
+      "eintritt": "kommunal (ca. 18 USD)",
+      "saison": "ganzjährig, früh morgens wenig Andrang",
+      "text": "Ca. 530 Stufen hinunter zum 70 m hohen Wasserfall mit Badestelle (nicht direkt unter dem Fall)."
+    },
+    {
+      "id": "cerro-chato",
+      "name": "Cerro Chato – Kratersee",
+      "gebiet": "Arenal · La Fortuna",
+      "wegpunkte": [
+        [
+          -84.7102,
+          10.4378
+        ],
+        [
+          -84.6883,
+          10.4429
+        ]
+      ],
+      "art": "hin-zurueck",
+      "km": 8,
+      "hm": 700,
+      "dauer": "4–5 h",
+      "stufe": 3,
+      "guide": "empfohlen",
+      "reservierung": false,
+      "eintritt": "über Arenal Observatory Lodge (Gebühr) oder Green Lagoon",
+      "saison": "Trockenzeit – sonst knöcheltiefer Schlamm",
+      "text": "Steiler, rutschiger Aufstieg durch Nebelwald auf den erloschenen Nachbarvulkan des Arenal mit grüner Kraterlagune (1.140 m)."
+    },
+    {
+      "id": "arenal-coladas",
+      "name": "PN Volcán Arenal – Las Coladas & Heliconias",
+      "gebiet": "Arenal",
+      "wegpunkte": [
+        [
+          -84.725,
+          10.459
+        ],
+        [
+          -84.7329,
+          10.4565
+        ]
+      ],
+      "art": "rundweg",
+      "km": 3.5,
+      "hm": 100,
+      "dauer": "2 h",
+      "stufe": 1,
+      "guide": "nein",
+      "reservierung": false,
+      "eintritt": "SINAC",
+      "saison": "ganzjährig",
+      "text": "Über die Lavafelder von 1992 mit nahem Blick auf den Vulkankegel; danach Aussicht auf den Arenal-See."
+    },
+    {
+      "id": "arenal-1968",
+      "name": "Arenal 1968 – Lavapfade",
+      "gebiet": "Arenal",
+      "wegpunkte": [
+        [
+          -84.7316,
+          10.4705
+        ]
+      ],
+      "art": "rundweg",
+      "km": 4.5,
+      "hm": 150,
+      "dauer": "2 h",
+      "stufe": 1,
+      "guide": "nein",
+      "reservierung": false,
+      "eintritt": "privat, Gebühr",
+      "saison": "ganzjährig",
+      "text": "Privates Gelände neben dem Nationalpark mit Pfaden über die Lavaströme von 1968 und Seeblick."
+    },
+    {
+      "id": "monteverde-reserva",
+      "name": "Reserva Bosque Nuboso Monteverde",
+      "gebiet": "Monteverde",
+      "wegpunkte": [
+        [
+          -84.7877,
+          10.3036
+        ]
+      ],
+      "art": "rundweg",
+      "km": 6,
+      "hm": 250,
+      "dauer": "3–4 h",
+      "stufe": 1,
+      "guide": "empfohlen",
+      "reservierung": false,
+      "eintritt": "privat (Centro Científico Tropical), ca. 25 USD",
+      "saison": "ganzjährig, Dez–Mär windig",
+      "text": "Der klassische Nebelwald: Moose, Epiphyten, Hängebrücke, Aussicht auf die Kontinentalscheide (La Ventana). Wegenetz mit Sendero Bosque Nuboso, El Río, Chuecha."
+    },
+    {
+      "id": "curi-cancha",
+      "name": "Reserva Curi-Cancha",
+      "gebiet": "Monteverde",
+      "wegpunkte": [
+        [
+          -84.8074,
+          10.3066
+        ]
+      ],
+      "art": "rundweg",
+      "km": 5,
+      "hm": 200,
+      "dauer": "2–3 h",
+      "stufe": 1,
+      "guide": "empfohlen",
+      "reservierung": false,
+      "eintritt": "privat, Kontingent – früh kommen",
+      "saison": "ganzjährig",
+      "text": "Ruhigeres Reservat mit guten Chancen auf Quetzals und Aussicht bis zum Golf von Nicoya."
+    },
+    {
+      "id": "santa-elena",
+      "name": "Reserva Santa Elena",
+      "gebiet": "Monteverde · Santa Elena",
+      "wegpunkte": [
+        [
+          -84.795,
+          10.3414
+        ]
+      ],
+      "art": "rundweg",
+      "km": 5,
+      "hm": 250,
+      "dauer": "2–3 h",
+      "stufe": 2,
+      "guide": "nein",
+      "reservierung": false,
+      "eintritt": "kommunal (Schule Santa Elena)",
+      "saison": "ganzjährig",
+      "text": "Höher und nebliger als die Monteverde-Reserve, weniger Besucher. An klaren Tagen Blick zum Arenal."
+    },
+    {
+      "id": "bajo-tigre",
+      "name": "Bajo del Tigre (Bosque Eterno de los Niños)",
+      "gebiet": "Monteverde",
+      "wegpunkte": [
+        [
+          -84.8145,
+          10.3056
+        ]
+      ],
+      "art": "rundweg",
+      "km": 3.5,
+      "hm": 150,
+      "dauer": "1,5–2 h",
+      "stufe": 1,
+      "guide": "nein",
+      "reservierung": false,
+      "eintritt": "privat",
+      "saison": "ganzjährig",
+      "text": "Leichte Wege am trockeneren Pazifikhang von Monteverde. Teil des größten privaten Schutzgebiets im Land."
+    },
+    {
+      "id": "cerro-amigos",
+      "name": "Cerro Amigos (Monteverde, 1.842 m)",
+      "gebiet": "Monteverde",
+      "wegpunkte": [
+        [
+          -84.8085,
+          10.3155
+        ],
+        [
+          -84.7934,
+          10.3171
+        ]
+      ],
+      "art": "hin-zurueck",
+      "km": 6,
+      "hm": 450,
+      "dauer": "2–3 h",
+      "stufe": 2,
+      "guide": "nein",
+      "reservierung": false,
+      "eintritt": "frei (Schotterweg)",
+      "saison": "morgens",
+      "text": "Steiler Fahrweg zum höchsten Punkt um Monteverde, bei Sicht mit Blick auf den Arenal."
+    },
+    {
+      "id": "tirimbina",
+      "name": "Tirimbina – Hängebrücken & Regenwald",
+      "gebiet": "La Virgen · Sarapiquí",
+      "wegpunkte": [
+        [
+          -84.1191,
+          10.3982
+        ]
+      ],
+      "art": "rundweg",
+      "km": 4,
+      "hm": 80,
+      "dauer": "2 h",
+      "stufe": 1,
+      "guide": "empfohlen",
+      "reservierung": false,
+      "eintritt": "privates Schutzgebiet",
+      "saison": "ganzjährig",
+      "text": "Tieflandregenwald mit langer Hängebrücke über den Río Sarapiquí."
+    },
+    {
+      "id": "la-selva",
+      "name": "Estación Biológica La Selva",
+      "gebiet": "Puerto Viejo de Sarapiquí",
+      "wegpunkte": [
+        [
+          -84.0064,
+          10.4247
+        ]
+      ],
+      "art": "rundweg",
+      "km": 5,
+      "hm": 50,
+      "dauer": "3 h",
+      "stufe": 1,
+      "guide": "pflicht",
+      "reservierung": true,
+      "eintritt": "geführte Tour (OET) vorab buchen",
+      "saison": "ganzjährig",
+      "text": "Berühmte Forschungsstation im Tiefland-Regenwald: Pfeilgiftfrösche, Pekaris, Tukane. Mit Sendero Universal."
+    }
+  ]
+}

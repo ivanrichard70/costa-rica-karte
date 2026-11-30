@@ -107,7 +107,9 @@ main { position: relative; flex: 1; min-height: 0; }
 @media (max-width: 760px) {
   .titel span { display: none; }
   .kopfleiste { gap: 8px; padding-left: 10px; padding-right: 10px; }
-  .werkzeuge { width: 100%; justify-content: space-between; margin: 0; }
+  .werkzeuge { width: 100%; justify-content: space-between; margin: 0; gap: 0; }
+  .werkzeuge button { padding: 4px 3px; min-width: 0; flex: 1 1 0; }
+  .werkzeuge button span { font-size: 10px; }
   .suche { max-width: none; }
   .panel {
     top: auto; left: 0; right: 0; bottom: 0; width: auto; height: 45%;
@@ -201,3 +203,30 @@ table.vergleich td.wert { font-weight: 700; color: #fff; border-radius: 4px; }
   width: 18px; height: 18px; background: #1a73e8; border: 3px solid #fff; border-radius: 50%;
   box-shadow: 0 0 0 2px rgba(26, 115, 232, 0.4);
 }
+
+/* ---------- Wandern & Fitness ---------- */
+.tour-marker {
+  width: 28px; height: 28px; border-radius: 50%; background: #fff; border: 3px solid;
+  display: flex; align-items: center; justify-content: center; font-size: 15px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.35);
+}
+.stufe {
+  display: inline-block; color: #fff; border-radius: 10px; padding: 1px 8px; font-size: 12px; font-weight: 600;
+}
+.punkt { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 6px; vertical-align: middle; }
+.tipp { background: #fff8e1; border-left: 4px solid #f5a400; padding: 8px 10px; border-radius: 6px; }
+.tour-eintrag {
+  padding: 8px 6px; border-bottom: 1px solid var(--rand); cursor: pointer;
+}
+.tour-eintrag:hover { background: var(--gruen-hell); }
+.tour-eintrag small { color: var(--text-leise); margin-left: 16px; }
+.filter-raster { display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 8px; margin-bottom: 8px; }
+.filter-raster label { display: flex; flex-direction: column; font-size: 13px; color: var(--text-leise); gap: 3px; }
+.filter-raster select { padding: 6px; border-radius: 8px; border: 1px solid var(--rand); font-size: 14px; }
+table.etappen { width: 100%; border-collapse: collapse; font-size: 13px; }
+table.etappen th, table.etappen td { padding: 5px 4px; border-bottom: 1px solid var(--rand); text-align: left; vertical-align: top; }
+table.etappen tbody tr { cursor: pointer; }
+table.etappen tbody tr:hover { background: var(--gruen-hell); }
+.linkliste { padding-left: 4px; list-style: none; }
+.linkliste li { margin: 4px 0; }
+.fakten .link { cursor: pointer; text-decoration: underline; }
